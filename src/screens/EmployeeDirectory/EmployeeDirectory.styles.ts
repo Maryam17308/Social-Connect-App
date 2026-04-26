@@ -1,0 +1,30 @@
+import { StyleSheet } from 'react-native';
+
+export const styles = StyleSheet.create({
+  container: { flex: 1, backgroundColor: '#F8F9FB' },
+  header: { padding: 25, backgroundColor: '#FFF', borderBottomLeftRadius: 30, borderBottomRightRadius: 30, elevation: 2 },
+  headerTitle: { fontSize: 24, fontWeight: '800', color: '#1A1A1A' },
+  subHeader: { fontSize: 14, color: '#007AFF', fontWeight: '600', marginTop: 4 },
+  card: {
+    backgroundColor: '#FFF',
+    borderRadius: 20,
+    padding: 16,
+    marginBottom: 16,
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    elevation: 4,
+    shadowColor: '#000',
+    shadowOpacity: 0.05,
+    shadowRadius: 10,
+  },
+  cardInfo: { flexDirection: 'row', alignItems: 'center', flex: 1 },
+  avatarCircle: { width: 50, height: 50, borderRadius: 25, backgroundColor: '#EBF5FF', justifyContent: 'center', alignItems: 'center' },
+  avatarText: { fontSize: 18, fontWeight: 'bold', color: '#007AFF' },
+  nameText: { fontSize: 17, fontWeight: '700', color: '#1A1A1A' },
+  roleText: { fontSize: 13, color: '#666', marginTop: 2 },
+  viewButton: { backgroundColor: '#007AFF', paddingVertical: 8, paddingHorizontal: 18, borderRadius: 12 },
+  viewButtonText: { color: '#FFF', fontWeight: 'bold', fontSize: 14 },
+  floatingGoBack: { position: 'absolute', bottom: 30, alignSelf: 'center', backgroundColor: '#1A1A1A', paddingVertical: 15, paddingHorizontal: 50, borderRadius: 30, elevation: 10 },
+  goBackText: { color: '#FFF', fontWeight: 'bold', fontSize: 16 },
+});
